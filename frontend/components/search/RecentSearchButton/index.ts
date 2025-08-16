@@ -1,0 +1,1 @@
+export { RecentSearchButton } from "./RecentSearchButton";

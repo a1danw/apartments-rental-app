@@ -1,0 +1,16 @@
+- go mod init apartments-server
+- go run main.go
+- go get github.com/joho/godotenv
+- go get github.com/kataras/iris/v12
+- go get github.com/kataras/iris/v12@latest
+- go get gorm.io/driver/postgres
+- go get github.com/go-playground/validator/v10
+- go mod tidy if depedencies cant be found
+
+- https://locationiq.com/ - maps api service
+- go get -u gorm.io/gorm - gorm for abstracting sql statemenets
+- Create postgres server - right click servers, Creare server group, Apartments, Right click apartments - Register new server, apartmentsserver
+  Connection - set to localhost, port defaults to 5432, maintenance database changed to apartments, username - apartmentsadmin, pw - password123, save password
+  Create new db in apartments server, right click databases, create db - apartmentsserverdb
+- go run main.go
+- check table has been created, apartmentsserverdb, schemas, tables, users, right click users, query tool, select * from users;
